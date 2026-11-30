@@ -1,0 +1,37 @@
+
+
+.imagen-destacada {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.imagen-destacada img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+.imagen-destacada figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    font-style: italic;
+}.columnas-serie {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Crea 2 columnas iguales */
+    gap: 2rem; /* Espacio entre columnas */
+    align-items: center;
+    margin-top: 1.5rem;
+}
+
+.columna img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .columnas-serie {
+        grid-template-columns: 1fr;
+    }
+}
